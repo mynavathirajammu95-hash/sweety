@@ -124,7 +124,7 @@ The seed script creates a demo user with readings for last month and this month:
 
 Open two terminals.
 
-**Terminal 1 – API** (http://localhost:5000)
+**Terminal 1 – API** (http://localhost:4000)
 
 ```powershell
 cd server

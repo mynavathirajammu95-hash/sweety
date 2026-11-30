@@ -1,6 +1,11 @@
 const app = require('./app');
 const config = require('./config');
 
-app.listen(config.port, () => {
+const server = app.listen(config.port, () => {
   console.log(`Sweety API running on http://localhost:${config.port}`);
+});
+
+server.on('error', (err) => {
+  console.error(`Could not start the API on port ${config.port}: ${err.message}`);
+  process.exit(1);
 });
